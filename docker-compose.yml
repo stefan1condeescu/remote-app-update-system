@@ -1,0 +1,9 @@
+services:
+  server:
+    build: .
+    ports:
+      - "8709:5000"
+    volumes:
+      - ./server_apps:/app/server_apps
+    environment:
+      - APPS_DIR=/app/server_apps
